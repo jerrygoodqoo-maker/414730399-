@@ -29,8 +29,8 @@ function setup() {
     fishes.push(new Fish());
   }
 
-  // 設置第一週至第七週的傳送門
-  let weekLabels = ["第一週", "第二週", "第三週", "第四週", "第五週", "第六週", "第七週"];
+  // 設置第一週至第九週的傳送門
+  let weekLabels = ["第一週", "第二週", "第三週", "第四週", "第五週", "第六週", "第七週", "第八週", "第九週"];
   let urls = [
     "第一周/index.html", 
     "第二周/index.html", 
@@ -38,11 +38,13 @@ function setup() {
     "第四周/index.html", 
     "第五周/index.html", 
     "第六周/index.html", 
-    "第七周/index.html"
+    "第七周/index.html",
+    "第八周/index.html",
+    "第九周/index.html"
   ];
   
   for (let i = 0; i < weekLabels.length; i++) {
-    // 調整分佈間距，確保 7 個傳送門都能在螢幕高度內均勻顯示
+    // 調整分佈間距，確保所有傳送門都能在螢幕高度內均勻顯示
     let yDist = 150 + (i * (height - 250) / (weekLabels.length - 1)); 
     let side = (i % 2 === 0 ? -100 : 100); 
     portals.push(new Portal(yDist, weekLabels[i], urls[i], side));
